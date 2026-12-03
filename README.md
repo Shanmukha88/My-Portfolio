@@ -1,5 +1,5 @@
 # My-Portfolio
-# Name: M Shanmukha Sravya
+# Name: M. Shanmukha Sravya
 # Roll no. 26001403
 # Branch: CSE-Data Science
 # Section: CSD1
